@@ -13,9 +13,6 @@
 
 An [OpenVX 1.3.2](https://www.khronos.org/openvx/) implementation written in Rust. rustVX provides the complete OpenVX Vision Feature Set through a standard C API (`libopenvx_ffi`), enabling existing OpenVX applications to use a memory-safe, portable backend with no source changes.
 
-> [!NOTE]
-> rustVX targets the **OpenVX 1.3.2** specification. The KHR Streaming extension pipeup APIs were recently added (see PR #54) and are now exercised in CI; the streaming CTS test suite passes and is included in the conformance totals below.
-
 ## Project status
 
 | Item | Status |
